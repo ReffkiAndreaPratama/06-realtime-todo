@@ -1,0 +1,41 @@
+:root {
+  --bg: #0d1117; --panel: #151b24; --line: #2b3648;
+  --text: #e8eef7; --dim: #8fa3c0; --accent: #5ad1ff; --green: #3ddc84; --red: #ff6b6b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif; display: flex; justify-content: center;
+}
+.app { width: min(680px, 94vw); padding: 36px 0 60px; }
+h1 { margin: 0 0 4px; font-size: 34px; }
+.sub { margin: 0 0 8px; color: var(--dim); }
+.status { color: var(--dim); font-size: 14px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; background: var(--red); }
+.dot.on { background: var(--green); }
+#add-form { display: flex; gap: 8px; margin: 18px 0 12px; }
+#new-title {
+  flex: 1; padding: 12px 14px; font-size: 16px; color: var(--text);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; outline: none;
+}
+#new-title:focus { border-color: var(--accent); }
+button {
+  padding: 10px 16px; font-size: 14px; color: var(--text); cursor: pointer;
+  background: #1e2836; border: 1px solid var(--line); border-radius: 8px;
+}
+button:hover { background: #2a3648; }
+button.ghost { background: transparent; }
+.filters { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+.filters button.active { background: #35445a; border-color: var(--accent); }
+.spacer { flex: 1; }
+#todo-list { list-style: none; margin: 0; padding: 0; }
+#todo-list li {
+  display: flex; gap: 10px; align-items: center; padding: 11px 12px; margin-bottom: 8px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+}
+#todo-list li.done .title { text-decoration: line-through; color: var(--dim); }
+#todo-list .title { flex: 1; word-break: break-word; }
+#todo-list input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--green); cursor: pointer; }
+#todo-list .del { color: var(--red); padding: 4px 10px; }
+.empty { color: var(--dim); text-align: center; padding: 28px 0; }
+footer { color: var(--dim); font-size: 13px; margin-top: 10px; }

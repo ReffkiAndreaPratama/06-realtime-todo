@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Realtime Todo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>Realtime Todo</h1>
+    <p class="sub">Open this page in two browsers — edits appear instantly in both.</p>
+    <p class="status"><span id="dot" class="dot off"></span><span id="status-text">connecting…</span>
+      · <span id="clients">0</span> online</p>
+  </header>
+
+  <form id="add-form">
+    <input id="new-title" type="text" maxlength="200" placeholder="What needs doing?" autocomplete="off">
+    <button type="submit">Add</button>
+  </form>
+
+  <nav class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="active">Active</button>
+    <button data-filter="done">Done</button>
+    <span class="spacer"></span>
+    <button id="clear-done" class="ghost">Clear done</button>
+  </nav>
+
+  <ul id="todo-list"></ul>
+  <p id="empty" class="empty">Nothing here yet. Add your first task above.</p>
+
+  <footer id="counts"></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
